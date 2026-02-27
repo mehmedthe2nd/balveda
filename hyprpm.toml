@@ -1,0 +1,12 @@
+[repository]
+name = "balveda"
+authors = ["mehmed-ii"]
+
+[balveda]
+description = "GNOME-style dynamic workspaces for Hyprland (gap compaction + one trailing empty workspace)."
+authors = ["mehmed-ii"]
+output = "build/balveda.so"
+build = [
+    "cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE=Release -S . -B build",
+    "cmake --build build -j",
+]
