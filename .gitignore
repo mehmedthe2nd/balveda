@@ -11,3 +11,7 @@ Makefile
 .DS_Store
 *.swp
 *.swo
+
+# Local planning/docs not tracked
+GIT_SETUP_AND_PUSH.md
+balveda.md
